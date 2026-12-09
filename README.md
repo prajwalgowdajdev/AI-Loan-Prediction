@@ -117,18 +117,6 @@ The application provides:
 - Improved model explainability.
 - Cloud deployment.
 
-## 👨‍💻 Project Team
-
-| Name | USN |
-|---|---|
-| Kushal Kumar GS | 24BBTCA066 |
-| Prajwal Gowda J | 24BBTCA087 |
-| S Chandrashekar | 24BBTCA100 |
-
-**Department:** Computer Science and Engineering (AI & ML)  
-**University:** CMR University, Bengaluru  
-**Semester:** V
-
 ## ⚠️ Disclaimer
 
 This project is developed for academic and educational purposes. Predictions are preliminary machine learning outputs and do not represent actual bank lending decisions.
